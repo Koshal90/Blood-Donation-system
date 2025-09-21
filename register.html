@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register as Donor</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    html, body { height:100%; }
+    body { display:flex; flex-direction:column; min-height:100vh; background:#f8f8f8; color:#333; }
+
+    header {
+      position: fixed; top:0; left:0; width:100%; background:#b30000; color:white; padding:15px; display:flex; justify-content:space-between; align-items:center; z-index:1000;
+    }
+    header h1 { font-size:1.8rem; }
+    header nav a { color:white; margin-left:20px; text-decoration:none; font-weight:bold; }
+
+    footer {
+      position: fixed; bottom:0; left:0; width:100%; background:#b30000; color:white; text-align:center; padding:15px; z-index:1000;
+    }
+
+    .content {
+      flex:1;
+      padding:90px 20px 70px 20px; /* top=header, bottom=footer */
+      display:flex; justify-content:center; align-items:center;
+    }
+
+    form {
+      max-width:500px; width:100%; background:white; padding:25px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+    form h2 { text-align:center; margin-bottom:20px; }
+    form input, form select, form button {
+      width:100%; padding:10px; margin:10px 0; font-size:1rem;
+    }
+    form button { background:#b30000; color:white; font-size:1.1rem; cursor:pointer; border:none; border-radius:5px; }
+    form button:hover { background:#ff3333; transition:0.3s; }
+
+    @media(max-width:768px){
+      form { padding:20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Blood Donation</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="donors.html">Donors</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <form id="donor-form">
+      <h2>Register as a Donor</h2>
+      <input type="hidden" id="editIndex">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <select id="bloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option>O+</option><option>A+</option><option>B+</option><option>AB+</option>
+        <option>O-</option><option>A-</option><option>B-</option><option>AB-</option>
+      </select>
+      <input type="text" id="city" placeholder="City" required>
+      <input type="tel" id="contact" placeholder="Contact Number" required>
+      <button type="submit">Save Donor</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Blood Donation System | Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

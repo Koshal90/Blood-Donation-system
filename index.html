@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation</title>
+  <style>
+    /* Reset */
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    html, body { height:100%; overflow-x:hidden; }
+
+    body { display:flex; flex-direction:column; }
+
+    /* Header */
+   header {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  background:#b30000;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+header h1 { font-size:1.8rem; }
+header nav a { color:white; margin-left:20px; text-decoration:none; font-weight:bold; }
+
+footer {
+  position: fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:#b30000;
+  color:white;
+  text-align:center;
+  padding:15px;
+  z-index:1000;
+}
+
+
+    /* Hero */
+    .hero {
+      position: relative;
+      top: 0;
+      width: 100%;
+      height: 100vh; /* Full viewport height */
+      background: url('https://i.ibb.co/VpP5H5Hz/Transforming-Lives-The-Powerful-Impact-of-Donating-Blood-2000x1000.jpg') no-repeat center center;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 { font-size: 3rem; text-shadow: 2px 2px 8px #000; }
+
+    .hero .btn {
+      margin-top: 20px;
+      padding: 10px 25px;
+      border: none;
+      background: #ff3333;
+      color: white;
+      font-size: 1.2rem;
+      cursor: pointer;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .hero h2 { font-size: 2rem; }
+      .hero .btn { font-size: 1rem; padding: 8px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Blood Donation</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="donors.html">Donors</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h2>Donate Blood, Save Lives ❤️</h2>
+    <a href="register.html" class="btn">Become a Donor</a>
+  </main>
+
+  <footer>
+    © 2025 Blood Donation System | Made with ❤️
+  </footer>
+</body>
+</html>
